@@ -1,0 +1,11 @@
+Age,Salary,Gender,City,Purchased
+25,50000,Male,Chennai,0
+30,60000,Female,Bangalore,1
+35,,Male,Hyderabad,1
+40,80000,Female,Chennai,0
+28,52000,Female,Mumbai,1
+45,90000,Male,Bangalore,0
+50,100000,Male,Delhi,1
+38,75000,,Mumbai,0
+29,58000,Female,Delhi,1
+42,,Male,Hyderabad,0
